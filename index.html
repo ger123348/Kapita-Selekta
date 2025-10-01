@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Laman Kapita Selekta — Gerhana Malik Ibrahim</title>
+  <style>
+    :root {
+      --bg: #f0f9ff;     /* biru muda */
+      --header: #38bdf8; /* biru cerah */
+      --card: #ffffff;
+      --muted: #64748b;
+      --accent: #0ea5e9;
+      --maxw: 900px;
+    }
+    body {
+      font-family: "Times New Roman", Times, serif;
+      background: var(--bg);
+      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    .container { max-width: var(--maxw); margin: 0 auto; padding: 24px 16px; }
+
+    header {
+      background: var(--header);
+      color: white;
+      padding: 24px 20px;
+      display: flex; gap: 16px; align-items: center;
+      border-radius: 0 0 16px 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .avatar {
+      width: 80px; height: 80px; border-radius: 50%;
+      background: white; color: var(--header);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 26px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+    h1 { margin: 0; font-size: 22px; font-weight: 700; }
+    p.lead { margin: 6px 0 0; font-size: 14px; opacity: 0.9; }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 20px 0;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    }
+    h2 { font-size: 18px; margin: 0 0 14px; color: var(--accent); }
+    h3 { font-size: 15px; margin: 12px 0 6px; color: #0f172a; }
+    table {
+      width: 100%; border-collapse: collapse;
+      font-size: 14px; margin-top: 8px;
+    }
+    table th {
+      text-align: left; color: #0f172a;
+      font-weight: 600; width: 160px;
+      padding: 6px 0;
+    }
+    table td {
+      padding: 6px 0;
+      border-bottom: 1px solid #e2e8f0;
+      color: #334155;
+    }
+    ul, ol { margin: 6px 0 0 20px; }
+    .badge {
+      display: inline-block; padding: 4px 8px; margin-right: 4px;
+      background: #bae6fd; color: #075985;
+      border-radius: 999px; font-size: 12px; font-weight: 500;
+    }
+    .row { display: flex; gap: 16px; flex-wrap: wrap; }
+    .col { flex: 1 1 250px; }
+
+    footer {
+      background: var(--header);
+      color: white;
+      text-align: center;
+      padding: 14px;
+      margin-top: 30px;
+      border-radius: 12px 12px 0 0;
+      font-size: 13px;
+    }
+
+    @media(max-width:600px){
+      header { flex-direction: column; align-items: flex-start; text-align: left; }
+      .avatar { width: 64px; height: 64px; font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="avatar">GM</div>
+    <div>
+      <h1>Laman Kapita Selekta — Gerhana Malik Ibrahim</h1>
+      <p class="lead">
+        Tugas Akhir | Kapita Selekta — RPL<br>
+        Judul: <strong>Rancang Bangun Aplikasi Monitoring Kesehatan Mental Mahasiswa Berbasis Mobile dengan Metode Mood Tracking</strong>
+      </p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- IDENTITAS -->
+    <section class="card" id="identitas">
+      <h2>Identitas Singkat</h2>
+      <table>
+        <tr><th>Nama</th><td>Gerhana Malik Ibrahim</td></tr>
+        <tr><th>NPM</th><td>2315061032</td></tr>
+        <tr><th>Program Studi</th><td>Teknik Informatika (Konsentrasi Rekayasa Perangkat Lunak)</td></tr>
+        <tr><th>Kontak</th><td>Email: gerhanamalikibrahim@gmail.com<br>GitHub: ger123348</td></tr>
+      </table>
+    </section>
+
+    <!-- RINGKASAN -->
+    <section class="card" id="ringkasan">
+      <h2>Ringkasan Proyek</h2>
+      <p>
+        Aplikasi mobile untuk monitoring kesehatan mental mahasiswa menggunakan mood tracking: pengguna mencatat suasana hati harian, aplikasi menyimpan histori mood, menampilkan grafik tren, serta memberi rekomendasi sederhana (self-help tips) dan rujukan bila diperlukan. Implementasi awal menggunakan <span class="badge">Flutter</span> + <span class="badge">Firebase</span>.
+      </p>
+    </section>
+
+    <!-- SWOT -->
+    <section class="card" id="swot">
+      <h2>Analisis SWOT</h2>
+      <div class="row">
+        <div class="col">
+          <h3>Strength</h3>
+          <ul>
+            <li>Keahlian mobile development (Flutter/Kotlin).</li>
+            <li>Framework & backend siap pakai (Firebase).</li>
+            <li>Topik relevan dan berdampak sosial.</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Weakness</h3>
+          <ul>
+            <li>Minim pengalaman riset psikologi.</li>
+            <li>Butuh uji pengguna yang etis.</li>
+            <li>Manajemen waktu.</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Opportunity</h3>
+          <ul>
+            <li>Kolaborasi dengan UKM konseling kampus.</li>
+            <li>Potensi jadi layanan kampus / startup.</li>
+            <li>Dukungan open-source.</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Threat</h3>
+          <ul>
+            <li>Isu privasi dan regulasi data.</li>
+            <li>Aplikasi serupa komersial.</li>
+            <li>Risiko adopsi rendah.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTER -->
+    <section class="card" id="porter">
+      <h2>Analisis Porter (5 Forces)</h2>
+      <table>
+        <tr><th>Threat of New Entrants</th><td>Aplikasi mobile mudah dibuat, namun kepercayaan pengguna di bidang kesehatan mental butuh kredibilitas.</td></tr>
+        <tr><th>Bargaining Power of Suppliers</th><td>Tools (Flutter, Firebase) murah / gratis, akses mudah.</td></tr>
+        <tr><th>Bargaining Power of Buyers</th><td>Mahasiswa menginginkan UX bagus; institusi kampus bisa minta fitur tambahan.</td></tr>
+        <tr><th>Threat of Substitutes</th><td>Aplikasi mood-tracker umum & catatan manual sudah ada, tapi integrasi kampus jadi keunggulan.</td></tr>
+        <tr><th>Industry Rivalry</th><td>Persaingan aplikasi mental health ketat secara global, tapi di kampus masih minim.</td></tr>
+      </table>
+    </section>
+
+    <!-- RASP -->
+    <section class="card" id="rasp">
+      <h2>RASP — Ringkasan • Aksi • Sumber • Pengembangan</h2>
+
+      <h3>Ringkasan</h3>
+      <p>Proyek ini membangun prototipe aplikasi mood-tracking untuk mahasiswa, menghasilkan laporan tren, serta saran self-help.</p>
+
+      <h3>Aksi</h3>
+      <ol>
+        <li>Requirement: wawancara mahasiswa & UKM konseling.</li>
+        <li>Desain UI/UX dengan Figma.</li>
+        <li>Pengembangan: Flutter + Firebase.</li>
+        <li>Testing: usability test (10 pengguna awal).</li>
+        <li>Evaluasi & penulisan laporan skripsi.</li>
+      </ol>
+
+      <h3>Sumber</h3>
+      <p>Referensi: jurnal mood tracking, HCI, dokumentasi Flutter & Firebase, pedoman etika penelitian.</p>
+
+      <h3>Pengembangan</h3>
+      <ul>
+        <li>v0.1 — Prototipe sederhana (mood input, histori).</li>
+        <li>v0.2 — Notifikasi & self-help tips.</li>
+        <li>v1.0 — Ekspor data anonim & integrasi rujukan kampus.</li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    Dibuat untuk Tugas Kapita Selekta — Gerhana Malik Ibrahim (2315061032)
+  </footer>
+
+</body>
+</html>
